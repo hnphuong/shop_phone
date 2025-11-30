@@ -13,7 +13,7 @@
 
 #### **src/pages/brands.ts** (Brands Listing)
 - ✅ Now uses `apiService.getCategories()` instead of mock data
-- ✅ Fetches categories from: `https://test.nicehairvietnam.com/api/category`
+- ✅ Fetches categories from: `http://localhost:8088/api/category`
 - ✅ Maps categories as brands using:
   - `category.code` → brand ID
   - `category.name` → brand name
@@ -22,7 +22,7 @@
 
 #### **src/pages/brand.ts** (Brand Detail)
 - ✅ Now uses `apiService.getProductsByCategory(brandId)` 
-- ✅ Fetches products from: `https://test.nicehairvietnam.com/api/list-product-by-category/{categoryId}`
+- ✅ Fetches products from: `http://localhost:8088/api/list-product-by-category/{categoryId}`
 - ✅ Displays all products for the selected brand/category
 - ✅ Updated cart functionality to work without mock API
 - ✅ Extracts product data from DOM elements when adding to cart
@@ -46,7 +46,7 @@
 ### 5. API Integration
 - ✅ Categories endpoint: `GET /api/category`
 - ✅ Products by category: `GET /api/list-product-by-category/{categoryId}`
-- ✅ Example: `https://test.nicehairvietnam.com/api/list-product-by-category/apple`
+- ✅ Example: `http://localhost:8088/api/list-product-by-category/apple`
 
 ## Result
 

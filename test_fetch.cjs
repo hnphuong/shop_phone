@@ -1,7 +1,7 @@
 
 const https = require('https');
 
-const url = 'https://test.nicehairvietnam.com/api/list-product-by-category/samsung';
+const url = 'http://localhost:8088/api/list-product-by-category/samsung';
 
 https.get(url, (res) => {
     let data = '';

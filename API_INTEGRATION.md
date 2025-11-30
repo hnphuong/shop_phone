@@ -11,7 +11,7 @@ This project integrates two APIs from the backend "Danh mục sản phẩm" (Pro
 
 ### Base URL
 ```
-https://test.nicehairvietnam.com
+http://localhost:8088
 ```
 
 ### API 1: Get Categories List

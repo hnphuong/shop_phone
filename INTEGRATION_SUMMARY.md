@@ -74,7 +74,7 @@ const products = await apiService.getProductsByCategory('category-id', 1, 20);
 
 ## API Configuration
 
-**Base URL:** `https://test.nicehairvietnam.com`
+**Base URL:** `http://localhost:8088`
 
 ### Request Format
 - Method: GET
@@ -135,7 +135,7 @@ All APIs return JSON with this structure:
 ## Next Steps
 
 1. **Verify Backend Access**
-   - Ensure `https://test.nicehairvietnam.com` is accessible
+   - Ensure `http://localhost:8088` is accessible
    - Check CORS configuration allows frontend requests
 
 2. **Test with Real Data**

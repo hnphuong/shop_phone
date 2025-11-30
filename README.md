@@ -183,7 +183,7 @@ Two APIs from "Danh mục sản phẩm" (Product Category) section:
    - Supports pagination
    - Displays on `/category/:categoryId` page
 
-**Backend URL:** `https://test.nicehairvietnam.com`
+**Backend URL:** `http://localhost:8088`
 
 For detailed API documentation, see [API_INTEGRATION.md](./API_INTEGRATION.md)
 
